@@ -25,10 +25,10 @@ def bulk_discount(items):
 
 
 def loyalty_level(orders_count):
+    if orders_count > 20:
+        return "platinum"
     if orders_count > 10:
         return "gold"
     if orders_count > 5:
         return "silver"
-    if orders_count > 10:
-        return "platinum"
     return "basic"
